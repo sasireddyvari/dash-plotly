@@ -7,15 +7,13 @@ Interactive dashboard built with Plotly Dash and sample COVID reporting data.
 - Developed an interactive dashboard using Dash and Plotly.
 - Connected CSV-based data to charts and dashboard callbacks.
 
-## Architecture / workflow
+## Workflow
 
 ```text
 CSV data → transformation → Plotly charts → Dash callbacks → browser dashboard
 ```
 
-## Advantages and trade-offs
-
-The dashboard uses historical data; it is not a current public health source.
+**Dataset:** Historical COVID reporting data.
 
 ## Repository structure
 
