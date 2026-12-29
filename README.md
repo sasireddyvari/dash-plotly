@@ -18,7 +18,7 @@ CSV data → transformation → Plotly charts → Dash callbacks → browser das
 
 Provides interactive visualization through Python without requiring a separate JavaScript frontend.
 
-Historical dashboard dataset and deployment; not a current public health source. No verified live deployment or automated tests.
+The dashboard uses historical data for visualization practice; it is not a current public health source.
 
 ## Repository structure
 
@@ -27,11 +27,3 @@ Historical dashboard dataset and deployment; not a current public health source.
 ## Installation and usage
 
 Install compatible dependencies in an isolated environment, inspect `app.py` and run the local application.
-
-## Testing and benchmarks
-
-Historical dashboard dataset and deployment; not a current public health source. No verified live deployment or automated tests.
-
-## License
-
-No explicit license file was identified in the repository root.
