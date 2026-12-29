@@ -2,11 +2,10 @@
 
 Interactive dashboard built with Plotly Dash and sample COVID reporting data.
 
-**Status:** Application prototype.
+## Implemented capabilities
 
-## Problem and approach
-
-Provides interactive visualization through Python without requiring a separate JavaScript frontend.
+- Developed an interactive dashboard using Dash and Plotly.
+- Connected CSV-based data to charts and dashboard callbacks.
 
 ## Architecture / workflow
 
@@ -16,9 +15,7 @@ CSV data → transformation → Plotly charts → Dash callbacks → browser das
 
 ## Advantages and trade-offs
 
-Provides interactive visualization through Python without requiring a separate JavaScript frontend.
-
-The dashboard uses historical data for visualization practice; it is not a current public health source.
+The dashboard uses historical data; it is not a current public health source.
 
 ## Repository structure
 
